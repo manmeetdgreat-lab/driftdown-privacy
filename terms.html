@@ -19,14 +19,26 @@
   p { margin: 8px 0; }
   ul { padding-left: 22px; margin: 8px 0; }
   a { color: #E2AA6E; }
-  .fine { color: #8E8B85; font-size: 15px; }
+  .fine { color: #ABA8A3; font-size: 15px; }
+  main { overflow-wrap: anywhere; }
+  a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  nav { display: flex; flex-wrap: wrap; gap: 0 1rem; margin: 1.25rem 0; }
+  nav a { display: inline-flex; align-items: center; min-height: 48px; }
+  h2[id] { scroll-margin-top: 1.25rem; }
+  @media (max-width: 420px) { h1 { font-size: 1.8rem; } }
 </style>
 </head>
 <body>
 <main>
 <p style="letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;opacity:.75">Check Zanas Ltd</p>
 <h1>Driftdown terms of use</h1>
-<p class="fine">Version 1.0. Last updated 9 December 2026.</p>
+<p class="fine">Version 1.1. Last updated <time datetime="2026-12-18">18 December 2026</time>.</p>
+<nav aria-label="Plans and privacy">
+  <a href="#plans">Plans</a>
+  <a href="#cancellation">Cancellation</a>
+  <a href="#lifetime">Lifetime</a>
+  <a href="./">Privacy</a>
+</nav>
 
 <h2>The short version</h2>
 <ul>
@@ -57,12 +69,12 @@
 <p>We give you a personal licence to use Driftdown on Android devices you own or control, for your own use and not for business.</p>
 <p>The app and its sounds belong to Check Zanas Ltd. Please do not copy, extract, share, sell or broadcast the sounds, and do not take the app apart or try to get round its payment checks, except where the law says you may.</p>
 
-<h2>5. Plans, prices and payment</h2>
+<h2 id="plans">5. Plans, prices and payment</h2>
 <p>Driftdown offers a monthly subscription, a yearly subscription and a single payment called Lifetime. The price for your country, with any tax, is shown in the app and on the Google Play payment screen before you pay.</p>
 <p>All payments are taken by Google Play using the payment method on your Google account. We never see your card details. Google's own terms apply to the payment.</p>
 <p>We may change prices for new purchases. If the price of a subscription you already have is going to change, Google Play will tell you first and you can cancel before the change.</p>
 
-<h2>6. Free trial, renewal and how to cancel</h2>
+<h2 id="cancellation">6. Free trial, renewal and how to cancel</h2>
 <p>If Google Play offers you a free first month, it takes your payment details when you start and charges nothing for that month. Cancel before the month ends and you pay nothing.</p>
 <p>A subscription renews by itself at the price shown, each month or each year, until you cancel.</p>
 <p>You can cancel at any time in the Google Play app: tap your profile picture, open Payments and subscriptions, then Subscriptions, then Driftdown. In Driftdown, Settings has a link that takes you there. After you cancel you keep access until the end of the period you have paid for. Deleting the app does not cancel a subscription.</p>
@@ -72,7 +84,7 @@
 <p>If you live in the United Kingdom or the European Economic Area, the law may give you 14 days to change your mind about a purchase. For digital content that starts straight away, Google Play asks you at checkout to agree that this right ends once the content is supplied. Google Play's refund policy explains this.</p>
 <p>If something is wrong with Driftdown or with your purchase, write to us and we will help.</p>
 
-<h2>8. Lifetime</h2>
+<h2 id="lifetime">8. Lifetime</h2>
 <h3>What it is</h3>
 <p>Lifetime is a single payment made through Google Play. It unlocks everything in Driftdown and it does not renew.</p>
 <h3>What "Lifetime" means</h3>
@@ -107,7 +119,7 @@
 <p>If Driftdown damages your phone or other digital content because we did not use reasonable care and skill, we will repair the damage or pay you compensation.</p>
 
 <h2>11. Privacy</h2>
-<p>Driftdown has no account and your sleep answers stay on your phone. Our <a href="./">privacy policy</a> explains what little information is involved. If you email us about a refund, we use your email address and order number only to deal with that request.</p>
+<p>You do not need a Driftdown account. The app saves sleep answers on your device and does not send them to us. Android may include app data in your device backup. Our <a href="./#backups">privacy policy</a> explains how backups work. If you email us about a refund, we use your email address and order number only to deal with that request.</p>
 
 <h2>12. Changes to these terms</h2>
 <p>We may update these terms, for example when the app or the law changes. The date and version at the top will change, and for an important change we will tell you in an app update and on this page. A change will not take away a right you already have for something you have already paid for.</p>
